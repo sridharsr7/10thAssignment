@@ -1,0 +1,39 @@
+.navbar {
+  width: 100vw;
+  min-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 2rem;
+  background: #222; 
+  border-bottom: 1px solid #eee;
+  position: sticky; 
+  top: 0;
+  z-index: 100;
+}
+.logo{
+    color: #fff;
+    font-size: 20px;
+}
+.navbar ul {
+    display: inline-flex;
+    gap: 10px;
+}
+.navbar ul li {
+    list-style: none;
+}
+.navbar ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+.cart-count{
+    background-color: rgb(9, 0, 15);
+    padding: 5px;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    display: inline-block;
+    font-size: 12px;
+    text-align: center;;
+}
